@@ -41,10 +41,7 @@
 
 ### GitHub
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JsURN&show_icons=true&theme=midnight-purple&hide_border=true" alt="Jonathan's GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JsURN&layout=compact&theme=midnight-purple&hide_border=true" alt="Most used languages">
-</p>
+Explore my [repositories](https://github.com/JsURN?tab=repositories) and [recent activity](https://github.com/JsURN?tab=overview).
 
 <p align="center">
   Thanks for stopping by — feel free to explore my projects or connect with me!
